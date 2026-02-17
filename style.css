@@ -45,7 +45,7 @@ body {
 /* HERO */
 .hero {
     height: 80vh;
-    background-image: url("https://images.unsplash.com/photo-1549880338-65ddcdfd017b");
+    background-image: url("https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/9110af151679499.631031d378e1e.jpg");
     background-size: cover;
     background-position: center;
     display: flex;
@@ -97,4 +97,5 @@ footer {
     color: white;
     text-align: center;
     padding: 20px;
+
 }
